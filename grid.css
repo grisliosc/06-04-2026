@@ -1,0 +1,29 @@
+/* Mobile (Default) */
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(10, 100px); 
+}
+
+.item {
+    background-color: lightblue;
+    border: 1px solid black;
+    text-align: center;
+}
+
+/* Tablet (768px and up) */
+@media screen and (min-width: 768px) {
+    .container {
+        grid-template-columns: 1fr 5fr;
+        grid-template-rows: repeat(2, 150px); 
+    }
+}
+
+/* Laptop (1200px and up) */
+@media screen and (min-width: 1200px) {
+    .container {
+        grid-template-columns: 1fr 5fr 1fr 2fr;
+        grid-template-rows: repeat(5, 150px); 
+        /* Note: gap: 20px; */
+    }
+}
